@@ -1,6 +1,6 @@
 import { PageHero,Reveal } from '../components/Shared'
 import { images } from '../data'
-import { Building2,Check,Factory,Handshake,MapPin,PackageSearch,Truck } from 'lucide-react'
+import { Building2,Check,Factory,Handshake,Mail,MapPin,PackageSearch,Phone,Truck } from 'lucide-react'
 
 export default function Contact(){return <>
  <PageHero eyebrow="PAVIKA ENTERPRISE" title="Business details" accent="at a glance." text="A clear overview of the enterprise, its location, trading model and sourcing capabilities." image={images.worker}/>
@@ -15,5 +15,5 @@ export default function Contact(){return <>
 
  <section className="requirement-details shell"><Reveal><div className="section-label">FOR A PRODUCT DISCUSSION</div><h2>Details customers<br/><i>should keep ready.</i></h2></Reveal><Reveal><p>When approaching Pavika Enterprise for a requirement, the following information helps create a clearer and more useful sourcing conversation.</p><ul><li><Check/>Product name and exact specification</li><li><Check/>Required quantity or expected recurring volume</li><li><Check/>Preferred make, model, grade or composition</li><li><Check/>Delivery location and expected timeline</li><li><Check/>Packaging or documentation requirements</li><li><Check/>Relevant commercial expectations</li></ul></Reveal></section>
 
- <section className="details-note"><div className="shell"><MapPin/><div><span>BUSINESS LOCATION</span><h2>Kanpur, Uttar Pradesh, India</h2><p>Phone number, email address and complete office address can be added here when supplied by the client.</p></div></div></section>
+ <section className="details-note"><div className="shell"><MapPin/><div><span>CONTACT INFORMATION</span><h2>EWS 4557, Awas Vikas 3, Panki Road,<br/>Kalyanpur, Kanpur – 208017</h2><div className="contact-links"><a href="tel:+919196055019"><Phone/>+91 91960 55019</a><a href="mailto:piku.chidda21@gmail.com"><Mail/>piku.chidda21@gmail.com</a></div></div></div></section>
  </>}

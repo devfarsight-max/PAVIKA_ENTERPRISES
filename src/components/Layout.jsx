@@ -62,7 +62,7 @@ export function Footer() {
       <div className="footer-brand"><Link className="brand brand-footer" to="/"><LogoMark /></Link><p>Reliable sourcing. Suitable solutions.<br />Stronger business supply.</p></div>
       <div><b>Company</b><Link to="/about">About</Link><Link to="/services">Services</Link><Link to="/contact">Contact</Link></div>
       <div><b>Capabilities</b><Link to="/products">Product sourcing</Link><span>Direct supply</span><span>Commission trading</span></div>
-      <div><b>Location</b><span>Kanpur, Uttar Pradesh</span><span>India</span></div>
+      <div><b>Contact</b><a href="tel:+919196055019">+91 91960 55019</a><a href="mailto:piku.chidda21@gmail.com">piku.chidda21@gmail.com</a><span>EWS 4557, Awas Vikas 3,<br />Panki Road, Kalyanpur,<br />Kanpur – 208017</span></div>
     </div>
     <div className="shell copyright"><span>© {new Date().getFullYear()} Pavika Enterprises</span><span>B2B trading & supply solutions</span></div>
   </footer>
