@@ -28,8 +28,8 @@ body {
 main { padding-top: 96px; }
 
 .brand { display: flex; align-items: center; }
-.logo-mark { width: auto; height: 86px; object-fit: contain; display: block; border-radius: 4px; }
-.brand-footer .logo-mark { width: 180px; height: auto; }
+.logo-mark { width: 112px; height: 86px; object-fit: contain; display: block; filter: drop-shadow(0 1px 1px rgba(3,43,58,.7)) drop-shadow(0 0 5px rgba(3,43,58,.22)); }
+.brand-footer .logo-mark { width: 180px; height: 126px; filter: none; }
 .nav-scrolled .logo-mark { height: 68px; }
 
 .nav nav > a:not(.nav-cta) { position: relative; }
@@ -89,6 +89,6 @@ main { padding-top: 96px; }
 @media (max-width: 850px) {
   .nav { height: 82px; }
   main { padding-top: 82px; }
-  .logo-mark { width: auto; height: 70px; }
+  .logo-mark { width: 100px; height: 70px; }
   .nav nav { top: 82px; border-top: 3px solid var(--cyan); color: var(--navy); }
 }
